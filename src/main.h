@@ -6,7 +6,7 @@
 /*   By: mamiandr <mamiandr@student.42antananari    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/23 05:36:30 by mamiandr          #+#    #+#             */
-/*   Updated: 2026/11/30 10:22:15 by mamiandr         ###   ########.fr       */
+/*   Updated: 2026/11/30 21:21:51 by mamiandr         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -23,7 +23,6 @@ typedef struct s_Coder
 	int			last_compile_time;
 	int			last_debug_time;
 	int			last_refactor_time;
-	t_Params	*params;
 }	t_Coder;
 
 typedef struct s_Dongle
