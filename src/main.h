@@ -1,12 +1,12 @@
 /* ************************************************************************** */
 /*                                                                            */
-/*                                                       :::      ::::::::    */
-/*   main.h                                            :+:      :+:    :+:    */
-/*                                                   +:+ +:+         +:+      */
-/*   By: mamiandr <mamiandr@student.42antananarivo.#+#  +:+       +#+         */
-/*                                               +#+#+#+#+#+   +#+            */
-/*   Created: 2026/11/23 05:36:30 by mamiandr         #+#    #+#              */
-/*   Updated: 2026/11/26 12:26:55 by mamiandr        ###   ########.fr        */
+/*                                                        :::      ::::::::   */
+/*   main.h                                             :+:      :+:    :+:   */
+/*                                                    +:+ +:+         +:+     */
+/*   By: mamiandr <mamiandr@student.42antananari    +#+  +:+       +#+        */
+/*                                                +#+#+#+#+#+   +#+           */
+/*   Created: 2026/11/23 05:36:30 by mamiandr          #+#    #+#             */
+/*   Updated: 2026/11/30 10:22:15 by mamiandr         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -16,7 +16,7 @@
 
 typedef struct s_Coder
 {
-	int			id;
+	pthread_t			id;
 	int			in_action;
 	int			compiles_done;
 	int			is_burnt_out;
@@ -37,6 +37,7 @@ typedef struct s_workSpace
 {
 	t_Params	params;
 	t_Coder		*coders;
+	pthread_t	*threads;
 	t_Dongle	*dongles;
 }	t_workSpace;
 #endif
